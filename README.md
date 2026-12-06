@@ -18,16 +18,11 @@
 <tr>
 <td width="60%" valign="top">
 
-**Cauã Barcelos Corrêa**, here — an **Electrical Engineering** student at **UFES** who works with data every day.
+Electrical Engineering student at **UFES**.
 
-I fell in love with programming as a teenager and never stopped. What shaped me most as a programmer was video games.
+Data, computer vision and automation.
 
-I like real problems, with messy data and people waiting for the answer. I start with the simplest thing that works, **measure the result** and only then make it pretty.
-
-- 🧭 **How I work:** little code, clear names, a single README. If the team can't maintain it, it isn't done.
-- ⚡ **What drives me:** watching an hours-long task become one click, and the number on screen matching what happens in the field.
-- 🔒 Company data stays inside the company — from the first script.
-- 🗣️ Portuguese (native) · English (fluent)
+I measure before I say it got better.
 
 </td>
 <td width="40%" align="center">
