@@ -33,58 +33,34 @@ I measure before I say it got better.
 
 ---
 
-<h2 align="center">🛠️ Projects</h2>
+<h2 align="center">Projects</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 👁️ Artemis
-<sub>Computer vision · in production</sub>
-
-Batch image analysis: a detector finds the objects of interest, a second model confirms the finding and a confidence rule only decides on its own when it is certain. A check done by hand, photo by photo, now takes seconds.
-
-`Python` `YOLO` `PyTorch` `JavaScript` `Power BI`
+**TapSync**<br/>
+NFC + QR plates that send customers to reviews, WhatsApp or a website.
 
 </td>
 <td width="50%" valign="top">
 
-### 📡 TapSync
-<sub>Own product · NFC</sub>
-
-NFC plate with a QR code that takes customers straight to a business channel — reviews, WhatsApp or a website — with the destination managed from a dashboard.
-
-`Next.js` `TypeScript` `Supabase` `Tailwind` `Vercel` `Docker`
+**Artemis**<br/>
+Computer vision that checks photos in batches. Hours of manual review, now seconds.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-### 🐾 [Lince](https://github.com/devcabo/lince)
-<sub>Labeling tool</sub>
-
-Local image labeler, no external service. Open the photo folder, draw boxes with a few shortcuts and export ready to train computer vision models. Images never leave the machine.
-
-`Python` `HTML/JS` `Git`
+**[Lince](https://github.com/devcabo/lince)**<br/>
+Local image labeler for training vision models. Images never leave the machine.
 
 </td>
 <td width="50%" valign="top">
 
-### 🏛️ UFES Scholarship
-<sub>Web · automation · support</sub>
-
-A [room-finder website](https://github.com/devcabo/localizador-salas-ufes), an automated USB drive to update computers and a database tracking every machine in and out — plus day-to-day service desk tickets.
-
-`HTML` `CSS` `JavaScript` `MySQL` `Bash`
-
-</td>
-</tr>
-<tr>
-<td colspan="2" align="center">
-
-### 🌐 Correa Digital
-<sub>Custom websites</sub> — custom website development and maintenance.
+**Correa Digital**<br/>
+Custom websites, built and maintained.
 
 </td>
 </tr>
