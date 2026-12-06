@@ -20,7 +20,7 @@ Trabalho bastante com **visão computacional** e **aprendizado de máquina**: tr
 
 ---
 
-<h2>Projetos</h2>
+<h2>🛠️ Projetos</h2>
 
 <table>
 <tr>
