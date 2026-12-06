@@ -1,39 +1,39 @@
 <p align="center">
-  <img src="./assets/banner.png" alt="devcabo banner" width="100%" />
+  <img src="./assets/banner.png" alt="banner devcabo" width="100%" />
 </p>
 
-<h1 align="center">Hi 👋, I'm devcabo</h1>
+<h1 align="center">Oi 👋, eu sou o devcabo</h1>
 
-<h3 align="center">Data Developer · Computer Vision · Automation</h3>
+<h3 align="center">Desenvolvedor de Dados · Visão Computacional · Automação</h3>
 
-<p align="center">I build pipelines, models and tools that turn raw data into information:<br/>computer vision, automations and reports that teams use every day.</p>
+<p align="center">Construo pipelines, modelos e ferramentas que transformam dado bruto em informação:<br/>visão computacional, automações e relatórios que as equipes usam todo dia.</p>
 
 <p align="center"><a href="https://devcabo.com.br"><b>🌐 devcabo.com.br</b></a></p>
 
 ---
 
-<h2 align="center">🚀 About Me</h2>
+<h2 align="center">🚀 Sobre mim</h2>
 
-I'm a data developer focused on **smart solutions for manual, repetitive work** - the kind of task that eats hours and should be one click.
+Sou desenvolvedor de dados com foco em **soluções inteligentes para trabalhos manuais e repetitivos** - aquele tipo de tarefa que come horas e deveria ser um clique.
 
-I work a lot with **computer vision** and **machine learning**: training models that look at images and make the call a person used to make by hand.
+Trabalho bastante com **visão computacional** e **aprendizado de máquina**: treino modelos que olham as imagens e tomam a decisão que antes era feita à mão.
 
 ---
 
-<h2 align="center">Projects</h2>
+<h2 align="center">Projetos</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 **TapSync**<br/>
-NFC + QR plates for businesses, with a maintenance system and dashboard.
+Placas NFC + QR para negócios, com sistema de manutenção e dashboard.
 
 </td>
 <td width="50%" valign="top">
 
 **Artemis**<br/>
-Computer vision that checks photos in batches. Hours of manual review, now seconds.
+Visão computacional que confere fotos em lote. Horas de conferência manual viraram segundos.
 
 </td>
 </tr>
@@ -41,13 +41,13 @@ Computer vision that checks photos in batches. Hours of manual review, now secon
 <td width="50%" valign="top">
 
 **[Lince](https://github.com/devcabo/lince)**<br/>
-Local image labeler for training vision models. Images never leave the machine.
+Rotulador de imagens local para treinar modelos de visão. As imagens não saem da máquina.
 
 </td>
 <td width="50%" valign="top">
 
 **Correa Digital**<br/>
-Custom websites, built and maintained.
+Sites sob medida, criação e manutenção.
 
 </td>
 </tr>
@@ -55,13 +55,13 @@ Custom websites, built and maintained.
 
 ---
 
-<h2 align="center">🤝 Connect</h2>
+<h2 align="center">🤝 Contato</h2>
 
 <p align="center">
-  <a href="https://devcabo.com.br"><img src="https://img.icons8.com/fluency/96/domain.png" height="44" alt="Website" /></a>
+  <a href="https://devcabo.com.br"><img src="https://img.icons8.com/fluency/96/domain.png" height="44" alt="Site" /></a>
   <a href="https://github.com/devcabo"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/devcabo/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="44" alt="LinkedIn" /></a>
-  <a href="mailto:contato@devcabo.com.br"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="44" alt="Email" /></a>
+  <a href="mailto:contato@devcabo.com.br"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="44" alt="E-mail" /></a>
   <a href="https://instagram.com/devcabo"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="44" alt="Instagram" /></a>
 </p>
 
@@ -99,8 +99,8 @@ Custom websites, built and maintained.
 
 ---
 
-<h2 align="center">📈 Contribution Activity</h2>
+<h2 align="center">📈 Contribuições</h2>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/58a6ff/devcabo" alt="Contribution chart" width="100%" />
+  <img src="https://ghchart.rshah.org/58a6ff/devcabo" alt="Gráfico de contribuições" width="100%" />
 </p>
