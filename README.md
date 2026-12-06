@@ -16,6 +16,8 @@
 
 I'm a data developer focused on **smart solutions for manual, repetitive work** - the kind of task that eats hours and should be one click.
 
+I work a lot with **computer vision** and **machine learning**: training models that look at images and make the call a person used to make by hand.
+
 ---
 
 <h2 align="center">Projects</h2>
