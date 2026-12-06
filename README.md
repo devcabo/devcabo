@@ -112,14 +112,6 @@ Custom websites, built and maintained.
 
 ---
 
-<h2 align="center">📊 GitHub Stats</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=devcabo&theme=github-dark-blue&hide_border=true&background=161B22" alt="GitHub streak" />
-</p>
-
----
-
 <h2 align="center">📈 Contribution Activity</h2>
 
 <p align="center">
