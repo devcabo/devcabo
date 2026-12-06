@@ -16,7 +16,7 @@
 
 <table border="0">
 <tr>
-<td width="60%" valign="top">
+<td width="65%" valign="middle">
 
 Electrical Engineering student at **UFES**.
 
@@ -25,8 +25,8 @@ Data, computer vision and automation.
 I measure before I say it got better.
 
 </td>
-<td width="40%" align="center">
-  <img src="./assets/cat.png" alt="pixel black cat in front of the moon" width="260" />
+<td width="35%" align="center" valign="middle">
+  <img src="./assets/cat.png" alt="pixel black cat in front of the moon" width="170" />
 </td>
 </tr>
 </table>
