@@ -33,18 +33,6 @@ I measure before I say it got better.
 
 ---
 
-<h2 align="center">🤝 Connect</h2>
-
-<p align="center">
-  <a href="https://devcabo.com.br"><img src="https://img.icons8.com/fluency/96/domain.png" height="44" alt="Website" /></a>
-  <a href="https://github.com/devcabo"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/devcabo/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="44" alt="LinkedIn" /></a>
-  <a href="mailto:contato@devcabo.com.br"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="44" alt="Email" /></a>
-  <a href="https://instagram.com/devcabo"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="44" alt="Instagram" /></a>
-</p>
-
----
-
 <h2 align="center">🛠️ Projects</h2>
 
 <table>
@@ -101,6 +89,18 @@ A [room-finder website](https://github.com/devcabo/localizador-salas-ufes), an a
 </td>
 </tr>
 </table>
+
+---
+
+<h2 align="center">🤝 Connect</h2>
+
+<p align="center">
+  <a href="https://devcabo.com.br"><img src="https://img.icons8.com/fluency/96/domain.png" height="44" alt="Website" /></a>
+  <a href="https://github.com/devcabo"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" /></a>
+  <a href="https://www.linkedin.com/in/devcabo/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="44" alt="LinkedIn" /></a>
+  <a href="mailto:contato@devcabo.com.br"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" height="44" alt="Email" /></a>
+  <a href="https://instagram.com/devcabo"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="44" alt="Instagram" /></a>
+</p>
 
 ---
 
