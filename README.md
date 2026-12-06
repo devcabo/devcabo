@@ -14,11 +14,7 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-I'm a data developer focused on **smart solutions for manual, repetitive work** — the kind of task that eats hours and should be one click.
-
-I work across data, computer vision and automation: pipelines, models and tools that turn raw data into decisions teams use every day.
-
-I start with the simplest thing that works, measure the result, and only then make it pretty. Clean code, clear names, one README — if the team can't maintain it, it isn't done.
+I'm a data developer focused on **smart solutions for manual, repetitive work** - the kind of task that eats hours and should be one click.
 
 ---
 
