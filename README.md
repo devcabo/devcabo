@@ -129,7 +129,7 @@ A [room-finder website](https://github.com/devcabo/localizador-salas-ufes), an a
   <img src="https://cdn.simpleicons.org/databricks/FF3621" height="44" alt="Databricks" title="Databricks" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/sap/0FAAFF" height="44" alt="SAP" title="SAP" />&nbsp;&nbsp;
   <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" height="44" alt="Power BI" title="Power BI" />&nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" height="34" alt="Excel" />
+  <img src="https://img.icons8.com/fluency/96/microsoft-excel-2019.png" height="44" alt="Excel" title="Excel" />
 </p>
 
 ---
