@@ -27,7 +27,7 @@ I work a lot with **computer vision** and **machine learning**: training models 
 <td width="50%" valign="top">
 
 **TapSync**<br/>
-NFC + QR plates that send customers to reviews, WhatsApp or a website. Comes with its own maintenance system and a dashboard to manage every plate and change where it points anytime, no reprint needed.
+NFC + QR plates for businesses, with a maintenance system and dashboard.
 
 </td>
 <td width="50%" valign="top">
