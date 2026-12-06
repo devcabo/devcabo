@@ -102,7 +102,6 @@ A [room-finder website](https://github.com/devcabo/localizador-salas-ufes), an a
   <a href="https://instagram.com/devcabo"><img src="https://skillicons.dev/icons?i=instagram&theme=dark" height="44" alt="Instagram" /></a>
 </p>
 
----
 
 <h2 align="center">💻 Tech Stack</h2>
 
