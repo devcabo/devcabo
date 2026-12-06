@@ -125,7 +125,7 @@ A [room-finder website](https://github.com/devcabo/localizador-salas-ufes), an a
 </p>
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="44" alt="pandas" title="pandas" />&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/ultralytics/FFFFFF" height="44" alt="YOLO" title="YOLO (Ultralytics)" />&nbsp;&nbsp;
+  <img src="./assets/icons/yolo.svg" height="44" alt="YOLO" title="YOLO (Ultralytics)" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/databricks/FF3621" height="44" alt="Databricks" title="Databricks" />&nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/sap/0FAAFF" height="44" alt="SAP" title="SAP" />&nbsp;&nbsp;
   <img src="./assets/icons/powerbi.svg" height="44" alt="Power BI" title="Power BI" />&nbsp;&nbsp;
