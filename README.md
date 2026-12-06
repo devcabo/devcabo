@@ -37,7 +37,7 @@ I like real problems, with messy data and people waiting for the answer. I start
 
 </td>
 <td width="40%" align="center">
-  <img src="./assets/vision.png" alt="pixel CRT monitor detecting a utility pole" width="260" />
+  <img src="./assets/cat.png" alt="pixel black cat in front of the moon" width="260" />
 </td>
 </tr>
 </table>
