@@ -4,7 +4,7 @@
 
 <h1 align="center">Oi 👋, eu sou o devcabo</h1>
 
-<h3 align="center">Desenvolvedor de Dados · Visão Computacional · Automação</h3>
+<h3 align="center">Desenvolvedor de Dados · Visão Computacional · Automação · Software Inteligente</h3>
 
 <p align="center">Construo pipelines, modelos e ferramentas que transformam dado bruto em informação:<br/>visão computacional, automações e relatórios que as equipes usam todo dia.</p>
 
