@@ -1,18 +1,18 @@
-<p align="center">
+<p>
   <img src="./assets/banner.png" alt="banner devcabo" width="100%" />
 </p>
 
-<h1 align="center">Oi 👋, eu sou o devcabo</h1>
+<h1>Oi 👋, eu sou o devcabo</h1>
 
-<h3 align="center">Desenvolvedor de Dados · Visão Computacional · Automação · Software Inteligente</h3>
+<h3>Desenvolvedor de Dados · Visão Computacional · Automação · Software Inteligente</h3>
 
-<p align="center">Construo pipelines, modelos e ferramentas que transformam dado bruto em informação:<br/>visão computacional, automações e relatórios que as equipes usam todo dia.</p>
+<p>Construo pipelines, modelos e ferramentas que transformam dado bruto em informação:<br/>visão computacional, automações e relatórios que as equipes usam todo dia.</p>
 
-<p align="center"><a href="https://devcabo.com.br"><b>🌐 devcabo.com.br</b></a></p>
+<p><a href="https://devcabo.com.br"><b>🌐 devcabo.com.br</b></a></p>
 
 ---
 
-<h2 align="center">🚀 Sobre mim</h2>
+<h2>🚀 Sobre mim</h2>
 
 Sou desenvolvedor de dados com foco em **soluções inteligentes para trabalhos manuais e repetitivos** - aquele tipo de tarefa que come horas e deveria ser um clique.
 
@@ -20,7 +20,7 @@ Trabalho bastante com **visão computacional** e **aprendizado de máquina**: tr
 
 ---
 
-<h2 align="center">Projetos</h2>
+<h2>Projetos</h2>
 
 <table>
 <tr>
@@ -55,9 +55,9 @@ Sites sob medida, criação e manutenção.
 
 ---
 
-<h2 align="center">🤝 Contato</h2>
+<h2>🤝 Contato</h2>
 
-<p align="center">
+<p>
   <a href="https://devcabo.com.br"><img src="https://img.icons8.com/fluency/96/domain.png" height="44" alt="Site" /></a>
   <a href="https://github.com/devcabo"><img src="https://skillicons.dev/icons?i=github&theme=dark" height="44" alt="GitHub" /></a>
   <a href="https://www.linkedin.com/in/devcabo/"><img src="https://skillicons.dev/icons?i=linkedin&theme=dark" height="44" alt="LinkedIn" /></a>
@@ -66,9 +66,9 @@ Sites sob medida, criação e manutenção.
 </p>
 
 
-<h2 align="center">💻 Tech Stack</h2>
+<h2>💻 Tech Stack</h2>
 
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="YOLO" />
@@ -99,9 +99,9 @@ Sites sob medida, criação e manutenção.
 
 ---
 
-<h2 align="center">📈 Contribuições</h2>
+<h2>📈 Contribuições</h2>
 
-<p align="center">
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devcabo/devcabo/output/contrib-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devcabo/devcabo/output/contrib-light.svg">
