@@ -37,7 +37,7 @@ I like real problems, with messy data and people waiting for the answer. I start
 
 </td>
 <td width="40%" align="center">
-  <img src="./assets/cat.png" alt="pixel cat" width="260" />
+  <img src="./assets/vision.png" alt="pixel CRT monitor detecting a utility pole" width="260" />
 </td>
 </tr>
 </table>
@@ -146,12 +146,4 @@ A [room-finder website](https://github.com/devcabo/localizador-salas-ufes), an a
 
 <p align="center">
   <img src="https://ghchart.rshah.org/58a6ff/devcabo" alt="Contribution chart" width="100%" />
-</p>
-
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devcabo/devcabo/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devcabo/devcabo/output/github-snake.svg">
-  <img alt="github snake animation" src="https://raw.githubusercontent.com/devcabo/devcabo/output/github-snake.svg">
-</picture>
 </p>
