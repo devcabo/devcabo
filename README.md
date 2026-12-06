@@ -99,7 +99,7 @@ Sites sob medida, criação e manutenção.
 
 <h2>📈 Contribuições</h2>
 
-<p>
+<p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devcabo/devcabo/output/contrib-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/devcabo/devcabo/output/contrib-light.svg">
