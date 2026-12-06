@@ -6,12 +6,6 @@
 
 <h3 align="center">Data Developer · Computer Vision · Automation</h3>
 
-<p align="center">
-  <a href="https://devcabo.com.br">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=E6EDF3&center=true&vCenter=true&width=500&lines=data+turned+into+decisions.;Before+I+say+it+got+better%2C+I+measure+it.;Electrical+Engineering+%40+UFES" alt="Typing SVG" />
-  </a>
-</p>
-
 <p align="center">I build pipelines, models and tools that turn raw data into information:<br/>computer vision, automations and reports that teams use every day.</p>
 
 <p align="center"><a href="https://devcabo.com.br"><b>🌐 devcabo.com.br</b></a></p>
