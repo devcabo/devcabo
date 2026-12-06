@@ -25,7 +25,7 @@ I'm a data developer focused on **smart solutions for manual, repetitive work** 
 <td width="50%" valign="top">
 
 **TapSync**<br/>
-NFC + QR plates that send customers to reviews, WhatsApp or a website.
+NFC + QR plates that send customers to reviews, WhatsApp or a website. Comes with its own maintenance system and a dashboard to manage every plate and change where it points anytime, no reprint needed.
 
 </td>
 <td width="50%" valign="top">
