@@ -14,22 +14,11 @@
 
 <h2 align="center">🚀 About Me</h2>
 
-<table border="0">
-<tr>
-<td width="65%" valign="middle">
+I'm a data developer focused on **smart solutions for manual, repetitive work** — the kind of task that eats hours and should be one click.
 
-Electrical Engineering student at **UFES**.
+I work across data, computer vision and automation: pipelines, models and tools that turn raw data into decisions teams use every day.
 
-Data, computer vision and automation.
-
-I measure before I say it got better.
-
-</td>
-<td width="35%" align="center" valign="middle">
-  <img src="./assets/cat.png" alt="pixel black cat in front of the moon" width="170" />
-</td>
-</tr>
-</table>
+I start with the simplest thing that works, measure the result, and only then make it pretty. Clean code, clear names, one README — if the team can't maintain it, it isn't done.
 
 ---
 
