@@ -8,7 +8,7 @@
 
 <p>Construo pipelines, modelos e ferramentas que transformam dado bruto em informação:<br/>visão computacional, automações e relatórios que as equipes usam todo dia.</p>
 
-<p><a href="https://devcabo.com.br"><b>🌐 devcabo.com.br</b></a></p>
+<p align="center"><a href="https://devcabo.com.br"><b>🌐 devcabo.com.br</b></a></p>
 
 ---
 
