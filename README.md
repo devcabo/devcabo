@@ -27,7 +27,7 @@ Trabalho bastante com **visão computacional** e **aprendizado de máquina**: tr
 <td width="50%" valign="top">
 
 **TapSync**<br/>
-Placas NFC + QR para negócios, com sistema de manutenção e dashboard.
+Placas NFC + QR para negócios, com sistema de erp e crm.
 
 </td>
 <td width="50%" valign="top">
